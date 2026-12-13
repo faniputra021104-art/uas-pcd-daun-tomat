@@ -1,0 +1,28 @@
+{
+  "model": "DenseNet121 pre-trained ImageNet + fine-tuning conv5",
+  "jumlah_kelas": 10,
+  "kelas": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "mosaic_virus",
+    "septoria_spot",
+    "spotted_spider_mites",
+    "target_spot",
+    "yellow_leaf_curl"
+  ],
+  "jumlah_data": {
+    "train": 701,
+    "valid": 200,
+    "test": 100
+  },
+  "val_accuracy": 0.8500000238418579,
+  "val_loss": 0.5169028639793396,
+  "test_accuracy": 0.8399999737739563,
+  "test_loss": 0.6163482666015625,
+  "test_precision_macro": 0.8274458874458877,
+  "test_recall_macro": 0.8508694083694083,
+  "test_f1_macro": 0.816672800883327
+}
